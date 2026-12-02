@@ -38,7 +38,7 @@ console.log(exportSvg(board, { padding: 0 }));
 - `exportSvg(board, opts?)`: Deterministic SVG serializer.
 - `WhiteboardError`: Typed error with `.code` (`invalid_shape`, `too_many_shapes`, `input_too_large`, `invalid_op`, `unknown_shape`).
 
-## Why not <best-known alternative>?
+## Why not an existing alternative?
 
 Unlike tldraw or Excalidraw internals, this engine is a framework-free core with an explicit convergence rule and exact, deterministic SVG export, optimized for headless Node.js/browser environments without DOM dependence.
 
